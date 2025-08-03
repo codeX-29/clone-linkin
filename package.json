@@ -1,0 +1,16 @@
+{
+  "name": "linkedin-clone",
+  "version": "1.0.0",
+  "description": "A full-stack web application built with React (frontend) and Django (backend) that mimics the core features of LinkedIn.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  }
+}
